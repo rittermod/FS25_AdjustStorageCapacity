@@ -12,16 +12,14 @@ Need more room in your silos and trailers, or less to make the game harder? Adju
 Press K near a building or vehicle, press K while driving, or use the K button in the Production, Animals, Workshop, and Construction screens. A dialog lists every fill type or fill unit: double-click a row to type a new capacity. Capacities are saved with the savegame.
 
 Features:
+- Silos and storage tanks: set the capacity of each fill type, or the shared capacity when all fill types share one
+- Production storage: set the capacity of each input and output
+- Animal pens: storage such as straw, water, milk, and manure, plus the food trough
+- Vehicles: each fill unit of trailers, harvesters, sprayers, spreaders, tankers, and loader shovels and buckets
 - Lowering a capacity never destroys product: it stops at the current fill level and says so
-- Reset All restores a building's or vehicle's original capacities
 - Auto-scaled weight, on by default: an expanded vehicle's full load weighs what its original full load did, so it stays drivable
 - Auto-scaled speed, on by default: expanded storage loads trailers faster, and a vehicle unloads at a speed that follows its capacity
 - Multiplayer support: the host and admins adjust any farm's storage and vehicles, farm managers their own farm's; the host or an admin changes the settings
-
-Notes:
-- Only bulk storage: bunker silos, manure heaps, pallets, bales, and big bags can't be adjusted
-- Vehicle fill units the game sizes itself or counts in pieces stay locked, such as baler chambers, bale loaders, tree planters, and levelers
-- Buildings and vehicles that no farm owns can't be adjusted, not even by an admin
 
 Source: https://github.com/rittermod/FS25_AdjustStorageCapacity
 
