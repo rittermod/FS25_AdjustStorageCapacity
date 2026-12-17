@@ -27,13 +27,6 @@ source(modDirectory .. "scripts/vehicles/RmVehicleCapacityActivatable.lua")
 source(modDirectory .. "scripts/vehicles/RmVehicleDetectionHandler.lua")
 source(modDirectory .. "scripts/placeables/RmPlaceableCapacityActivatable.lua")
 
--- Testing (conditional): tests/ is symlinked in as scripts/tests in dev checkouts
--- and stripped from release builds, so guard the source with fileExists.
-local testRunnerPath = modDirectory .. "scripts/tests/RmTestRunner.lua"
-if fileExists(testRunnerPath) then
-    source(testRunnerPath)
-end
-
 
 --- Validate and inject specialization into storage placeable types
 local function validatePlaceableTypes(typeManager)
